@@ -61,14 +61,13 @@ function drawResults(votes){
     tally[item.id].cost+=Number(item.price)||0;
     if(item.preparation)tally[item.id].preparations[item.preparation]=(tally[item.id].preparations[item.preparation]||0)+1;
   }));
-  const sorted=Object.values(tally).sort((a,b)=>b.count-a.count||a.name.localeCompare(b.name,'es'));
+  const sorted=Object.values(tally).sort((a,b)=>Math.floor(b.count/3)-Math.floor(a.count/3)||b.count%3-a.count%3||a.name.localeCompare(b.name,'es'));
   const chosen=sorted.slice(0,6);
-  const plannedTotal=chosen.reduce((sum,dish)=>sum+(dish.cost/dish.count)*3,0);
+  const plannedTotal=chosen.reduce((sum,dish)=>sum+Math.floor(dish.count/3)*(dish.cost/dish.count),0);
   document.querySelector('#stats').innerHTML=sorted.length?sorted.map((dish,index)=>{
     const groups=Math.floor(dish.count/3),remainder=dish.count%3;
     const prepText=Object.entries(dish.preparations).map(([prep,n])=>`${prep}: ${n}`).join(' · ');
-    const state=index<6?'<b class="menu-badge">3 unidades · en el menú</b>':'<b class="wait-badge">En espera</b>';
-    return `<div class="stat-row ${index<6?'selected-dish':''}"><div><strong>${dish.name}</strong><span>${dish.count} ${dish.count===1?'voto':'votos'} = ${groups} ${groups===1?'grupo':'grupos'} de 3${remainder?` + ${remainder} sueltos`:''}${prepText?`<br>${prepText}`:''}</span></div><div class="bar-wrap"><i style="width:${Math.max(4,Math.round(dish.count/votes.length*100))}%"></i></div><div class="dish-rank"><b>${index+1}.</b>${state}</div></div>`;
+    return `<div class="stat-row ${index<6?'selected-dish':''}"><div><strong>${dish.name}</strong><span>${dish.count} ${dish.count===1?'voto':'votos'} = ${groups} ${groups===1?'grupo':'grupos'} de 3${remainder?` + ${remainder} sueltos`:''}${prepText?`<br>${prepText}`:''}</span></div><div class="bar-wrap"><i style="width:${Math.max(4,Math.round(dish.count/votes.length*100))}%"></i></div><div class="dish-rank"><b>${index+1}.</b></div></div>`;
   }).join(''):'<p class="muted">Aún no hay selecciones. ¡Sé la primera persona en votar!</p>';
   document.querySelector('#group-total').textContent=money(plannedTotal);
   document.querySelector('#per-person').textContent=votes.length?money(plannedTotal/votes.length):'—';

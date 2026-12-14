@@ -34,10 +34,10 @@
             <li>Escribe tu nombre y vota una sola vez.</li>
             <li>Marca todos los platos que te apetecen y elige su tamaño.</li>
             <li>Cada grupo de <strong>3 votos</strong> para un plato cuenta como <strong>1 unidad</strong> de demanda.</li>
-            <li>Los <strong>6 platos con más votos</strong> formarán el menú; pediremos <strong>3 unidades de cada uno</strong>.</li>
+            <li>Los <strong>6 platos con más grupos de tres votos</strong> serán los elegidos para el menú.</li>
             <li>Si hay empate en el sexto puesto, se desempata por orden alfabético.</li>
           </ol>
-          <p class="rules-note">La calculadora estima el coste de esas 3 unidades por plato según los tamaños votados y lo divide entre quienes hayan votado.</p>
+          <p class="rules-note">Cada grupo completo de tres votos cuenta como un plato compartido. Los votos que sobren también sirven para ordenar el ranking.</p>
         </aside>
         <label class="name-label" for="voter-name">Tu nombre <span>Un voto por persona</span></label>
         <input id="voter-name" name="name" autocomplete="name" maxlength="60" required>
@@ -48,7 +48,7 @@
     </section>
     <section class="results section" id="resultados">
       <div class="section-heading"><div><p class="eyebrow dark">EL MENÚ VA TOMANDO FORMA</p><h2>Así vamos</h2></div><div class="voter-count"><strong id="voter-count">—</strong><span>personas<br>han votado</span></div></div>
-      <div class="results-layout"><div id="stats" class="stats"><p class="muted">Cargando resultados…</p></div><aside class="calculator"><p class="eyebrow">CUENTAS DE LA COMIDA</p><h3>¿Cuánto<br>pondremos?</h3><p class="calc-copy">Suma 3 unidades de cada uno de los 6 platos más votados y divide entre las personas que hayan votado.</p><div class="calc-total"><span>Total estimado del menú</span><strong id="group-total">0,00 €</strong></div><div class="calc-share"><span>Por persona votante</span><strong id="per-person">—</strong></div><small>Para cada plato se usa el precio medio del tamaño que haya elegido la gente. Estimación sin bebida ni servicio de pan y palillos (1 € por persona).</small></aside></div>
+      <div class="results-layout"><div id="stats" class="stats"><p class="muted">Cargando resultados…</p></div><aside class="calculator"><p class="eyebrow">CUENTAS DE LA COMIDA</p><h3>¿Cuánto<br>pondremos?</h3><p class="calc-copy">En los seis platos destacados, cada grupo completo de tres votos cuenta como un plato compartido. El total se divide entre quienes hayan votado.</p><div class="calc-total"><span>Total estimado del menú</span><strong id="group-total">0,00 €</strong></div><div class="calc-share"><span>Por persona votante</span><strong id="per-person">—</strong></div><small>Se usa el precio medio del tamaño elegido para cada plato. Estimación sin bebida ni servicio de pan y palillos (1 € por persona).</small></aside></div>
       <div class="names-box"><h3>Quiénes han votado</h3><p id="names">Todavía no hay votos.</p></div>
     </section>
   </main>
