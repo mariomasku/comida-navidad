@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#24133b">
+  <title>Comida de Navidad · BuleBar</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="config.js"></script>
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow">BRINDIS, SOBREMESA Y BUENA COMPAÑÍA</p>
+      <h1>Comida de<br><em>Navidad</em></h1>
+      <p class="intro">Vamos a elegir los platos que compartiremos en la comida de Navidad. Marca lo que te apetece: tu voto también cuenta para montar el menú.</p>
+      <div class="event"><span>✳</span><div><strong>BuleBar</strong><small>Sábado 26 de diciembre · desde las 14:00</small></div></div>
+      <a class="jump" href="#votar">Elegir platos <span>↓</span></a>
+    </div>
+    <div class="hero-art" aria-hidden="true"><div class="sun"></div><div class="plate plate-one"></div><div class="plate plate-two"></div><span class="art-star">✳</span><span class="art-note">mesa<br>para todos</span></div>
+  </header>
+  <main>
+    <section class="section intro-section" id="votar">
+      <div class="section-heading"><div><p class="eyebrow dark">LA CARTA · TÚ DECIDES</p><h2>¿Qué ponemos<br>en la mesa?</h2></div><p class="muted">Selecciona los platos que te apetecen. Los precios aparecen tal como figuran en la carta; en los platos con varios importes, elige el tamaño para calcular una estimación.</p></div>
+      <div id="status" class="status" role="status"></div>
+      <form id="vote-form">
+        <label class="name-label" for="voter-name">Tu nombre <span>Un voto por persona</span></label>
+        <input id="voter-name" name="name" autocomplete="name" maxlength="60" placeholder="Por ejemplo, María" required>
+        <nav id="category-nav" class="category-nav" aria-label="Saltar a una categoría de la carta"></nav>
+        <div id="menu" class="menu-grid"></div>
+        <div class="submit-row"><p>Tu selección se suma al recuento común.</p><button id="submit" type="submit">Guardar mi voto <span>↗</span></button></div>
+      </form>
+    </section>
+    <section class="results section" id="resultados">
+      <div class="section-heading"><div><p class="eyebrow dark">EL MENÚ VA TOMANDO FORMA</p><h2>Así vamos</h2></div><div class="voter-count"><strong id="voter-count">—</strong><span>personas<br>han votado</span></div></div>
+      <div class="results-layout"><div id="stats" class="stats"><p class="muted">Cargando resultados…</p></div><aside class="calculator"><p class="eyebrow">CUENTAS DE LA COMIDA</p><h3>¿Cuánto<br>pondremos?</h3><p class="calc-copy">Estimación con los votos recibidos: suma los platos elegidos y divide el total entre quienes han votado.</p><div class="calc-total"><span>Total estimado</span><strong id="group-total">0,00 €</strong></div><div class="calc-share"><span>Por persona votante</span><strong id="per-person">—</strong></div><small>Orientativo. No incluye bebida ni servicio de pan y palillos (1 € por persona, según la carta). Los platos con varios precios usan el importe elegido al votar.</small></aside></div>
+      <div class="names-box"><h3>Quiénes han votado</h3><p id="names">Todavía no hay votos.</p></div>
+    </section>
+  </main>
+  <footer><span>BuleBar · Comida de Navidad 2026</span><a href="#votar">Volver arriba ↑</a></footer>
+  <script src="app.js"></script>
+</body>
+</html>
