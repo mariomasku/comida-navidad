@@ -41,3 +41,18 @@ body{background:var(--cream);font-family:'Space Grotesk',sans-serif}
 .prep-choice input:focus-visible+span{outline:3px solid #56e8df;outline-offset:2px}
 .prep-choice input:disabled+span{opacity:.48;cursor:not-allowed}
 @media(max-width:760px){.category-icon{font-size:21px}.prep-options{gap:9px}.prep-choice{flex:1 1 125px}.prep-choice span{width:100%;min-height:44px;font-size:13px}}
+
+/* Voting rules and the final six-dish plan. */
+.voting-rules{margin:28px 0 30px;padding:22px 24px;border:2px solid #56e8df;border-radius:4px;background:#351c50;box-shadow:5px 5px 0 #ff4e9b;color:#fff8ed}
+.voting-rules .eyebrow{margin-bottom:8px}
+.voting-rules h3{margin:0 0 10px;font:18px 'Bungee',sans-serif;color:#ffe36d}
+.voting-rules ol{margin:0;padding-left:22px;display:grid;gap:7px;font-size:13px;line-height:1.55}
+.voting-rules li::marker{color:#56e8df;font-weight:700}
+.voting-rules strong{color:#ffe36d}
+.voting-rules .rules-note{font-size:11px;line-height:1.5;color:#d5c6df;margin:13px 0 0}
+.dish-rank{display:flex;align-items:flex-end;gap:7px;justify-content:flex-end;min-width:110px}
+.dish-rank>b{color:#ffe36d;font:17px 'Bungee',sans-serif}
+.menu-badge,.wait-badge{font-size:9px;line-height:1.25;color:#27143b;background:#56e8df;padding:4px 6px;border-radius:2px;white-space:nowrap}
+.wait-badge{color:#fff8ed;background:#59456a}
+.stat-row.selected-dish{background:#351c50;margin:0 -10px;padding:12px 10px;border:1px solid #56e8df;border-width:1px 0}
+@media(max-width:760px){.hero-art{opacity:.08;pointer-events:none}.voting-rules{margin:18px 0 24px;padding:18px 17px}.voting-rules ol{font-size:12px}.dish-rank{min-width:92px;gap:5px;flex-direction:column;align-items:flex-end}.dish-rank>b{font-size:14px}.menu-badge,.wait-badge{font-size:8px;padding:4px}.stat-row{grid-template-columns:minmax(125px,1fr) 45px minmax(88px,auto);gap:8px}}
