@@ -3,11 +3,11 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width,initial-scale=1">
-  <meta name="theme-color" content="#24133b">
+  <meta name="theme-color" content="#173b31">
   <title>Comida de Navidad · BuleBar</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bungee&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="config.js"></script>
 </head>
@@ -16,7 +16,7 @@
     <div class="hero-inner">
       <p class="eyebrow">BRINDIS, SOBREMESA Y BUENA COMPAÑÍA</p>
       <h1>Comida de<br><em>Navidad</em></h1>
-      <p class="intro">Vamos a elegir los platos que compartiremos en la comida de Navidad. Marca lo que te apetece: tu voto también cuenta para montar el menú.</p>
+      <p class="intro">Ayúdanos a elegir qué compartimos. Marca tus favoritos y consulta cómo va tomando forma el menú.</p>
       <div class="event"><span>✳</span><div><strong>BuleBar</strong><small>Sábado 26 de diciembre · desde las 14:00</small></div></div>
       <a class="jump" href="#votar">Elegir platos <span>↓</span></a>
     </div>
@@ -29,7 +29,6 @@
       <form id="vote-form">
         <label class="name-label" for="voter-name">Tu nombre <span>Un voto por persona</span></label>
         <input id="voter-name" name="name" autocomplete="name" maxlength="60" placeholder="Por ejemplo, María" required>
-        <nav id="category-nav" class="category-nav" aria-label="Saltar a una categoría de la carta"></nav>
         <div id="menu" class="menu-grid"></div>
         <div class="submit-row"><p>Tu selección se suma al recuento común.</p><button id="submit" type="submit">Guardar mi voto <span>↗</span></button></div>
       </form>
